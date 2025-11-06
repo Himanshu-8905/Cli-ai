@@ -47,7 +47,7 @@ const renderProgressBar = (percent: number) => {
   );
 };
 
-const Gemini = ({ query, onComplete }: GeminiProps) => {
+const ClaiScriptRunner = ({ query, onComplete }: GeminiProps) => {
   const [output, setOutput] = useState("");
   const [isLoading, setIsLoading] = useState(true);
   const [retryCount, setRetryCount] = useState(0);
@@ -274,4 +274,4 @@ Task: ${query}`;
   );
 };
 
-export default Gemini;
+export default ClaiScriptRunner;

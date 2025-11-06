@@ -2,7 +2,7 @@
 
 export const HELP_TEXT = `CLAI - Command Line AI Assistant
 
-CLAI is your Command Line AI Assistant. You can use text or voice commands to interact with it.
+CLAI is your Command Line AI Assistant. You can use text commands to interact with it.
 
 Features
 
